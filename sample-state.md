@@ -78,6 +78,5 @@
       visible: true
       }
     }
-    }
   }
 }
